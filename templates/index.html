@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Employee Management System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+			background-image: url('/static/image2.webp');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh; /* Ensure body fills the viewport height */
+        }
+        .container {
+            max-width: 2000px;
+            width: 100%;
+            background-color: brown;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 60px;
+            margin: 0;
+            flex: 1; /* Ensure container expands to fill body height */
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        .header-left {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .header-center {
+            text-align: center;
+            font-size: 24px;
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        .header-right {
+            text-align: right;
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        .feature {
+            width: 48%;
+            background-color: yellow;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        .feature h2 {
+            color: #4CAF50;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        .feature ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .feature li {
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .search-section {
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        .search-section h2 {
+            color: #4CAF50;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        .search-form {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+        .search-form input[type="text"] {
+            width: 60%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+            box-sizing: border-box;
+            font-weight: bold;
+        }
+        .search-form button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-left: 10px;
+            font-weight: bold;
+        }
+        .search-form button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-left">
+                {% if current_user.is_authenticated %}
+                    Welcome <strong>{{ current_user.username }}</strong>
+                {% endif %}
+            </div>
+            <div class="header-center">
+                Employee Management System
+            </div>
+            <div class="header-right">
+                {% if current_user.is_authenticated %}
+                    <a href="/logout">Logout</a>
+                {% else %}
+                    <a href="/login">Login</a> | <a href="/register">Register</a>
+                {% endif %}
+            </div>
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <h2>Manage Employees</h2>
+                <ul>
+                    <li><a href="/display">Display Employees</a></li>
+                    {% if current_user.role == 'admin' %}
+                        <li><a href="/add">Add Employee</a></li>
+                        <li><a href="/promote">Promote Employee</a></li>
+                        <li><a href="/remove">Remove Employee</a></li>
+                        <li><a href="/update">Update Employee</a></li>
+                    {% endif %}
+                </ul>
+            </div>
+            <div class="feature">
+                <h2>Performance Reviews</h2>
+                <ul>
+                    <li><a href="/display_reviews">View Performance Reviews</a></li>
+                    {% if current_user.role == 'admin' or current_user.role == 'manager' %}
+                        <li><a href="/add_review">Add Performance Review</a></li>
+                    {% endif %}
+                </ul>
+            </div>
+        </div>
+        
+        <div class="search-section">
+            <h2>Search Employees</h2>
+            <div class="search-form">
+                <form action="/search" method="GET">
+                    <input type="text" id="name" name="name" placeholder="Enter employee name" required>
+                    <button type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>

@@ -1,0 +1,294 @@
+2024-06-21 19:53:50,173:INFO: * Restarting with watchdog (windowsapi)
+2024-06-21 19:53:50,537:WARNING: * Debugger is active!
+2024-06-21 19:53:50,552:INFO: * Debugger PIN: 217-644-077
+2024-06-21 19:53:50,568:INFO: * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2024-06-21 19:54:48,304:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-06-21 19:54:48,304:INFO:[33mPress CTRL+C to quit[0m
+2024-06-21 19:54:48,304:INFO: * Restarting with stat
+2024-06-21 19:54:48,614:WARNING: * Debugger is active!
+2024-06-21 19:54:48,614:INFO: * Debugger PIN: 120-459-118
+2024-06-21 19:55:12,396:INFO:127.0.0.1 - - [21/Jun/2024 19:55:12] "[32mGET / HTTP/1.1[0m" 302 -
+2024-06-21 19:55:12,402:INFO:127.0.0.1 - - [21/Jun/2024 19:55:12] "GET /login?next=/ HTTP/1.1" 200 -
+2024-06-21 19:55:12,455:INFO:127.0.0.1 - - [21/Jun/2024 19:55:12] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2024-06-21 19:56:33,461:INFO:127.0.0.1 - - [21/Jun/2024 19:56:33] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2024-06-21 19:56:39,226:INFO:127.0.0.1 - - [21/Jun/2024 19:56:39] "GET /register HTTP/1.1" 200 -
+2024-06-21 19:58:13,328:INFO:User registered: udayk
+2024-06-21 19:58:13,329:INFO:127.0.0.1 - - [21/Jun/2024 19:58:13] "[32mPOST /register HTTP/1.1[0m" 302 -
+2024-06-21 19:58:13,333:INFO:127.0.0.1 - - [21/Jun/2024 19:58:13] "GET /login HTTP/1.1" 200 -
+2024-06-21 19:58:27,357:INFO:User logged in: udayk
+2024-06-21 19:58:27,358:INFO:127.0.0.1 - - [21/Jun/2024 19:58:27] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-21 19:58:27,366:INFO:127.0.0.1 - - [21/Jun/2024 19:58:27] "GET / HTTP/1.1" 200 -
+2024-06-21 19:58:32,148:INFO:User logged out: udayk
+2024-06-21 19:58:32,148:INFO:127.0.0.1 - - [21/Jun/2024 19:58:32] "[32mGET /logout HTTP/1.1[0m" 302 -
+2024-06-21 19:58:32,152:INFO:127.0.0.1 - - [21/Jun/2024 19:58:32] "GET /login HTTP/1.1" 200 -
+2024-06-21 19:58:45,690:INFO:User logged in: udayk
+2024-06-21 19:58:45,691:INFO:127.0.0.1 - - [21/Jun/2024 19:58:45] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-21 19:58:45,696:INFO:127.0.0.1 - - [21/Jun/2024 19:58:45] "GET / HTTP/1.1" 200 -
+2024-06-21 19:58:48,014:INFO:User logged out: udayk
+2024-06-21 19:58:48,014:INFO:127.0.0.1 - - [21/Jun/2024 19:58:48] "[32mGET /logout HTTP/1.1[0m" 302 -
+2024-06-21 19:58:48,018:INFO:127.0.0.1 - - [21/Jun/2024 19:58:48] "GET /login HTTP/1.1" 200 -
+2024-06-21 19:58:50,839:INFO:127.0.0.1 - - [21/Jun/2024 19:58:50] "GET /register HTTP/1.1" 200 -
+2024-06-21 19:59:09,438:INFO:User registered: udayk1
+2024-06-21 19:59:09,438:INFO:127.0.0.1 - - [21/Jun/2024 19:59:09] "[32mPOST /register HTTP/1.1[0m" 302 -
+2024-06-21 19:59:09,454:INFO:127.0.0.1 - - [21/Jun/2024 19:59:09] "GET /login HTTP/1.1" 200 -
+2024-06-21 19:59:21,939:INFO:User logged in: udayk1
+2024-06-21 19:59:21,939:INFO:127.0.0.1 - - [21/Jun/2024 19:59:21] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-21 19:59:21,939:INFO:127.0.0.1 - - [21/Jun/2024 19:59:21] "GET / HTTP/1.1" 200 -
+2024-06-21 19:59:27,249:INFO:127.0.0.1 - - [21/Jun/2024 19:59:27] "GET /add_review HTTP/1.1" 200 -
+2024-06-21 19:59:34,312:INFO:User logged out: udayk1
+2024-06-21 19:59:34,313:INFO:127.0.0.1 - - [21/Jun/2024 19:59:34] "[32mGET /logout HTTP/1.1[0m" 302 -
+2024-06-21 19:59:34,317:INFO:127.0.0.1 - - [21/Jun/2024 19:59:34] "GET /login HTTP/1.1" 200 -
+2024-06-21 19:59:37,176:INFO:127.0.0.1 - - [21/Jun/2024 19:59:37] "GET /register HTTP/1.1" 200 -
+2024-06-21 19:59:58,153:INFO:User registered: udayk12
+2024-06-21 19:59:58,153:INFO:127.0.0.1 - - [21/Jun/2024 19:59:58] "[32mPOST /register HTTP/1.1[0m" 302 -
+2024-06-21 19:59:58,153:INFO:127.0.0.1 - - [21/Jun/2024 19:59:58] "GET /login HTTP/1.1" 200 -
+2024-06-21 20:00:13,370:INFO:User logged in: udayk12
+2024-06-21 20:00:13,370:INFO:127.0.0.1 - - [21/Jun/2024 20:00:13] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-21 20:00:13,370:INFO:127.0.0.1 - - [21/Jun/2024 20:00:13] "GET / HTTP/1.1" 200 -
+2024-06-21 20:00:16,408:INFO:127.0.0.1 - - [21/Jun/2024 20:00:16] "[31m[1mGET /add_review HTTP/1.1[0m" 403 -
+2024-06-21 20:01:02,431:INFO:127.0.0.1 - - [21/Jun/2024 20:01:02] "GET /update HTTP/1.1" 200 -
+2024-06-21 20:17:23,705:INFO: * Detected change in 'D:\\Computronics_lab\\employee-management-system-using-python\\app.py', reloading
+2024-06-21 20:17:23,807:INFO: * Restarting with stat
+2024-06-21 20:17:24,119:WARNING: * Debugger is active!
+2024-06-21 20:17:24,119:INFO: * Debugger PIN: 120-459-118
+2024-06-21 20:17:37,163:INFO:127.0.0.1 - - [21/Jun/2024 20:17:37] "GET / HTTP/1.1" 200 -
+2024-06-21 20:17:39,802:INFO:127.0.0.1 - - [21/Jun/2024 20:17:39] "[31m[1mGET /add_review HTTP/1.1[0m" 403 -
+2024-06-21 20:17:44,698:INFO:127.0.0.1 - - [21/Jun/2024 20:17:44] "GET / HTTP/1.1" 200 -
+2024-06-21 20:17:47,355:INFO:127.0.0.1 - - [21/Jun/2024 20:17:47] "GET /remove HTTP/1.1" 200 -
+2024-06-21 20:17:50,586:INFO:127.0.0.1 - - [21/Jun/2024 20:17:50] "[31m[1mGET /add_review HTTP/1.1[0m" 403 -
+2024-06-21 20:17:58,457:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-06-21 20:17:58,457:INFO:[33mPress CTRL+C to quit[0m
+2024-06-21 20:17:58,457:INFO: * Restarting with stat
+2024-06-21 20:17:58,750:WARNING: * Debugger is active!
+2024-06-21 20:17:58,750:INFO: * Debugger PIN: 120-459-118
+2024-06-21 20:18:07,746:INFO:127.0.0.1 - - [21/Jun/2024 20:18:07] "GET / HTTP/1.1" 200 -
+2024-06-21 20:18:14,303:INFO:User logged out: udayk12
+2024-06-21 20:18:14,303:INFO:127.0.0.1 - - [21/Jun/2024 20:18:14] "[32mGET /logout HTTP/1.1[0m" 302 -
+2024-06-21 20:18:14,309:INFO:127.0.0.1 - - [21/Jun/2024 20:18:14] "GET /login HTTP/1.1" 200 -
+2024-06-21 20:18:18,040:INFO:127.0.0.1 - - [21/Jun/2024 20:18:18] "GET /login HTTP/1.1" 200 -
+2024-06-21 20:18:37,330:INFO:User logged in: udayk12
+2024-06-21 20:18:37,330:INFO:127.0.0.1 - - [21/Jun/2024 20:18:37] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-21 20:18:37,330:INFO:127.0.0.1 - - [21/Jun/2024 20:18:37] "GET / HTTP/1.1" 200 -
+2024-06-21 20:18:42,668:INFO:127.0.0.1 - - [21/Jun/2024 20:18:42] "[31m[1mGET /add_review HTTP/1.1[0m" 403 -
+2024-06-21 20:19:28,949:INFO: * Detected change in 'D:\\Computronics_lab\\employee-management-system-using-python\\app.py', reloading
+2024-06-21 20:19:29,036:INFO: * Restarting with stat
+2024-06-21 20:19:29,327:WARNING: * Debugger is active!
+2024-06-21 20:19:29,334:INFO: * Debugger PIN: 120-459-118
+2024-06-21 20:19:34,323:INFO:127.0.0.1 - - [21/Jun/2024 20:19:34] "GET / HTTP/1.1" 200 -
+2024-06-21 20:19:35,214:INFO:127.0.0.1 - - [21/Jun/2024 20:19:35] "GET / HTTP/1.1" 200 -
+2024-06-21 20:19:35,425:INFO:127.0.0.1 - - [21/Jun/2024 20:19:35] "GET / HTTP/1.1" 200 -
+2024-06-21 20:19:37,732:INFO:127.0.0.1 - - [21/Jun/2024 20:19:37] "[31m[1mGET /add_review HTTP/1.1[0m" 403 -
+2024-06-21 20:21:35,977:INFO: * Detected change in 'D:\\Computronics_lab\\employee-management-system-using-python\\app.py', reloading
+2024-06-21 20:21:36,074:INFO: * Restarting with stat
+2024-06-21 20:29:29,027:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-06-21 20:29:29,027:INFO:[33mPress CTRL+C to quit[0m
+2024-06-21 20:29:29,027:INFO: * Restarting with stat
+2024-06-21 20:29:29,321:WARNING: * Debugger is active!
+2024-06-21 20:29:29,324:INFO: * Debugger PIN: 120-459-118
+2024-06-21 20:29:37,012:INFO:127.0.0.1 - - [21/Jun/2024 20:29:37] "GET / HTTP/1.1" 200 -
+2024-06-21 20:29:41,896:INFO:127.0.0.1 - - [21/Jun/2024 20:29:41] "[31m[1mGET /add_review HTTP/1.1[0m" 403 -
+2024-06-21 20:29:44,233:INFO:127.0.0.1 - - [21/Jun/2024 20:29:44] "[31m[1mGET /add_review HTTP/1.1[0m" 403 -
+2024-06-21 20:29:50,695:INFO:User logged out: udayk12
+2024-06-21 20:29:50,696:INFO:127.0.0.1 - - [21/Jun/2024 20:29:50] "[32mGET /logout HTTP/1.1[0m" 302 -
+2024-06-21 20:29:50,703:INFO:127.0.0.1 - - [21/Jun/2024 20:29:50] "GET /login HTTP/1.1" 200 -
+2024-06-21 20:30:04,193:INFO:User logged in: udayk12
+2024-06-21 20:30:04,193:INFO:127.0.0.1 - - [21/Jun/2024 20:30:04] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-21 20:30:04,197:INFO:127.0.0.1 - - [21/Jun/2024 20:30:04] "GET / HTTP/1.1" 200 -
+2024-06-21 20:30:16,146:INFO:127.0.0.1 - - [21/Jun/2024 20:30:16] "[31m[1mGET /add_review HTTP/1.1[0m" 403 -
+2024-06-21 20:30:21,447:INFO:127.0.0.1 - - [21/Jun/2024 20:30:21] "GET /promote HTTP/1.1" 200 -
+2024-06-21 20:30:24,962:INFO:127.0.0.1 - - [21/Jun/2024 20:30:24] "GET /add HTTP/1.1" 200 -
+2024-06-21 20:30:28,970:INFO:127.0.0.1 - - [21/Jun/2024 20:30:28] "GET /display HTTP/1.1" 200 -
+2024-06-21 20:30:34,047:INFO:127.0.0.1 - - [21/Jun/2024 20:30:34] "[31m[1mGET /add_review HTTP/1.1[0m" 403 -
+2024-06-21 20:35:08,535:INFO: * Detected change in 'D:\\Computronics_lab\\employee-management-system-using-python\\app.py', reloading
+2024-06-21 20:35:08,596:INFO: * Restarting with stat
+2024-06-21 20:35:08,911:WARNING: * Debugger is active!
+2024-06-21 20:35:08,911:INFO: * Debugger PIN: 120-459-118
+2024-06-22 10:42:11,249:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-06-22 10:42:11,249:INFO:[33mPress CTRL+C to quit[0m
+2024-06-22 10:42:11,249:INFO: * Restarting with stat
+2024-06-22 10:42:11,574:WARNING: * Debugger is active!
+2024-06-22 10:42:11,581:INFO: * Debugger PIN: 120-459-118
+2024-06-22 10:42:52,450:INFO:127.0.0.1 - - [22/Jun/2024 10:42:52] "[32mGET / HTTP/1.1[0m" 302 -
+2024-06-22 10:42:52,461:INFO:127.0.0.1 - - [22/Jun/2024 10:42:52] "GET /login?next=/ HTTP/1.1" 200 -
+2024-06-22 10:42:53,577:INFO:127.0.0.1 - - [22/Jun/2024 10:42:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2024-06-22 10:43:34,694:INFO:User logged in: udayk1
+2024-06-22 10:43:34,702:INFO:127.0.0.1 - - [22/Jun/2024 10:43:34] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-22 10:43:34,735:INFO:127.0.0.1 - - [22/Jun/2024 10:43:34] "GET / HTTP/1.1" 200 -
+2024-06-22 10:43:40,544:INFO:127.0.0.1 - - [22/Jun/2024 10:43:40] "GET /add_review HTTP/1.1" 200 -
+2024-06-22 10:43:49,776:INFO:127.0.0.1 - - [22/Jun/2024 10:43:49] "[31m[1mPOST /add_review HTTP/1.1[0m" 400 -
+2024-06-22 10:44:00,065:INFO:127.0.0.1 - - [22/Jun/2024 10:44:00] "GET /display HTTP/1.1" 200 -
+2024-06-22 10:44:13,763:INFO:User logged out: udayk1
+2024-06-22 10:44:13,763:INFO:127.0.0.1 - - [22/Jun/2024 10:44:13] "[32mGET /logout HTTP/1.1[0m" 302 -
+2024-06-22 10:44:13,769:INFO:127.0.0.1 - - [22/Jun/2024 10:44:13] "GET /login HTTP/1.1" 200 -
+2024-06-22 10:44:35,104:INFO:User logged in: udayk12
+2024-06-22 10:44:35,104:INFO:127.0.0.1 - - [22/Jun/2024 10:44:35] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-22 10:44:35,112:INFO:127.0.0.1 - - [22/Jun/2024 10:44:35] "GET / HTTP/1.1" 200 -
+2024-06-22 10:44:42,591:INFO:127.0.0.1 - - [22/Jun/2024 10:44:42] "[31m[1mGET /add_review HTTP/1.1[0m" 403 -
+2024-06-22 10:44:48,015:INFO:127.0.0.1 - - [22/Jun/2024 10:44:48] "GET /add HTTP/1.1" 200 -
+2024-06-22 10:45:02,919:INFO:Added Employee: 12, uday kumar, engineer, 15000
+2024-06-22 10:45:02,919:INFO:127.0.0.1 - - [22/Jun/2024 10:45:02] "[32mPOST /add HTTP/1.1[0m" 302 -
+2024-06-22 10:45:02,935:INFO:127.0.0.1 - - [22/Jun/2024 10:45:02] "GET / HTTP/1.1" 200 -
+2024-06-22 10:45:12,809:INFO:User logged out: udayk12
+2024-06-22 10:45:12,809:INFO:127.0.0.1 - - [22/Jun/2024 10:45:12] "[32mGET /logout HTTP/1.1[0m" 302 -
+2024-06-22 10:45:12,818:INFO:127.0.0.1 - - [22/Jun/2024 10:45:12] "GET /login HTTP/1.1" 200 -
+2024-06-22 10:45:36,534:INFO:User logged in: udayk1
+2024-06-22 10:45:36,535:INFO:127.0.0.1 - - [22/Jun/2024 10:45:36] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-22 10:45:36,544:INFO:127.0.0.1 - - [22/Jun/2024 10:45:36] "GET / HTTP/1.1" 200 -
+2024-06-22 10:45:39,501:INFO:127.0.0.1 - - [22/Jun/2024 10:45:39] "GET /display HTTP/1.1" 200 -
+2024-06-22 10:45:43,849:INFO:127.0.0.1 - - [22/Jun/2024 10:45:43] "GET /add_review HTTP/1.1" 200 -
+2024-06-22 10:45:51,029:INFO:Added Performance Review for Employee ID: 12
+2024-06-22 10:45:51,029:INFO:127.0.0.1 - - [22/Jun/2024 10:45:51] "[32mPOST /add_review HTTP/1.1[0m" 302 -
+2024-06-22 10:45:51,038:INFO:127.0.0.1 - - [22/Jun/2024 10:45:51] "GET / HTTP/1.1" 200 -
+2024-06-22 10:46:07,503:INFO:User logged out: udayk1
+2024-06-22 10:46:07,511:INFO:127.0.0.1 - - [22/Jun/2024 10:46:07] "[32mGET /logout HTTP/1.1[0m" 302 -
+2024-06-22 10:46:07,518:INFO:127.0.0.1 - - [22/Jun/2024 10:46:07] "GET /login HTTP/1.1" 200 -
+2024-06-22 10:46:19,193:INFO:User logged in: udayk
+2024-06-22 10:46:19,193:INFO:127.0.0.1 - - [22/Jun/2024 10:46:19] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-22 10:46:19,202:INFO:127.0.0.1 - - [22/Jun/2024 10:46:19] "GET / HTTP/1.1" 200 -
+2024-06-22 11:04:09,873:INFO: * Detected change in 'D:\\Computronics_lab\\employee-management-system-using-python\\app.py', reloading
+2024-06-22 11:04:10,003:INFO: * Restarting with stat
+2024-06-22 11:04:10,617:WARNING: * Debugger is active!
+2024-06-22 11:04:10,620:INFO: * Debugger PIN: 120-459-118
+2024-06-22 11:04:55,358:INFO: * Detected change in 'D:\\Computronics_lab\\employee-management-system-using-python\\app.py', reloading
+2024-06-22 11:04:55,465:INFO: * Restarting with stat
+2024-06-22 11:04:55,820:WARNING: * Debugger is active!
+2024-06-22 11:04:55,820:INFO: * Debugger PIN: 120-459-118
+2024-06-22 11:04:59,696:INFO:User logged out: udayk
+2024-06-22 11:04:59,697:INFO:127.0.0.1 - - [22/Jun/2024 11:04:59] "[32mGET /logout HTTP/1.1[0m" 302 -
+2024-06-22 11:04:59,717:INFO:127.0.0.1 - - [22/Jun/2024 11:04:59] "GET /login HTTP/1.1" 200 -
+2024-06-22 11:05:02,120:INFO:127.0.0.1 - - [22/Jun/2024 11:05:02] "GET /register HTTP/1.1" 200 -
+2024-06-22 11:05:23,117:INFO:User registered: 12
+2024-06-22 11:05:23,117:INFO:127.0.0.1 - - [22/Jun/2024 11:05:23] "[32mPOST /register HTTP/1.1[0m" 302 -
+2024-06-22 11:05:23,126:INFO:127.0.0.1 - - [22/Jun/2024 11:05:23] "GET /login HTTP/1.1" 200 -
+2024-06-22 11:05:41,953:INFO:User logged in: 12
+2024-06-22 11:05:41,953:INFO:127.0.0.1 - - [22/Jun/2024 11:05:41] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-22 11:05:42,195:INFO:User logged in: 12
+2024-06-22 11:05:42,195:INFO:127.0.0.1 - - [22/Jun/2024 11:05:42] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-22 11:05:42,211:INFO:127.0.0.1 - - [22/Jun/2024 11:05:42] "GET / HTTP/1.1" 200 -
+2024-06-22 11:05:49,874:INFO:127.0.0.1 - - [22/Jun/2024 11:05:49] "GET /display HTTP/1.1" 200 -
+2024-06-22 11:06:14,260:INFO:User logged out: 12
+2024-06-22 11:06:14,266:INFO:127.0.0.1 - - [22/Jun/2024 11:06:14] "[32mGET /logout HTTP/1.1[0m" 302 -
+2024-06-22 11:06:14,274:INFO:127.0.0.1 - - [22/Jun/2024 11:06:14] "GET /login HTTP/1.1" 200 -
+2024-06-22 11:06:23,344:INFO: * Detected change in 'D:\\Computronics_lab\\employee-management-system-using-python\\app.py', reloading
+2024-06-22 11:06:23,428:INFO: * Restarting with stat
+2024-06-22 11:06:23,772:WARNING: * Debugger is active!
+2024-06-22 11:06:23,786:INFO: * Debugger PIN: 120-459-118
+2024-06-22 11:08:55,008:INFO:127.0.0.1 - - [22/Jun/2024 11:08:55] "GET /login HTTP/1.1" 200 -
+2024-06-22 11:12:50,075:INFO:127.0.0.1 - - [22/Jun/2024 11:12:50] "GET /login HTTP/1.1" 200 -
+2024-06-22 11:13:03,573:INFO:User logged in: udayk
+2024-06-22 11:13:03,573:INFO:127.0.0.1 - - [22/Jun/2024 11:13:03] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-22 11:13:03,596:INFO:127.0.0.1 - - [22/Jun/2024 11:13:03] "GET / HTTP/1.1" 200 -
+2024-06-22 11:13:06,598:INFO:127.0.0.1 - - [22/Jun/2024 11:13:06] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:13:35,765:INFO:127.0.0.1 - - [22/Jun/2024 11:13:35] "GET / HTTP/1.1" 200 -
+2024-06-22 11:13:41,912:INFO:127.0.0.1 - - [22/Jun/2024 11:13:41] "GET /display HTTP/1.1" 200 -
+2024-06-22 11:14:03,412:INFO:User logged out: udayk
+2024-06-22 11:14:03,412:INFO:127.0.0.1 - - [22/Jun/2024 11:14:03] "[32mGET /logout HTTP/1.1[0m" 302 -
+2024-06-22 11:14:03,419:INFO:127.0.0.1 - - [22/Jun/2024 11:14:03] "GET /login HTTP/1.1" 200 -
+2024-06-22 11:14:22,678:INFO:User logged in: udayk12
+2024-06-22 11:14:22,678:INFO:127.0.0.1 - - [22/Jun/2024 11:14:22] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-22 11:14:22,689:INFO:127.0.0.1 - - [22/Jun/2024 11:14:22] "GET / HTTP/1.1" 200 -
+2024-06-22 11:14:31,790:INFO:127.0.0.1 - - [22/Jun/2024 11:14:31] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:14:38,047:INFO:127.0.0.1 - - [22/Jun/2024 11:14:38] "[31m[1mGET /add_review HTTP/1.1[0m" 403 -
+2024-06-22 11:14:42,326:INFO:User logged out: udayk12
+2024-06-22 11:14:42,326:INFO:127.0.0.1 - - [22/Jun/2024 11:14:42] "[32mGET /logout HTTP/1.1[0m" 302 -
+2024-06-22 11:14:42,331:INFO:127.0.0.1 - - [22/Jun/2024 11:14:42] "GET /login HTTP/1.1" 200 -
+2024-06-22 11:14:57,767:INFO:User logged in: udayk1
+2024-06-22 11:14:57,767:INFO:127.0.0.1 - - [22/Jun/2024 11:14:57] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-22 11:14:57,776:INFO:127.0.0.1 - - [22/Jun/2024 11:14:57] "GET / HTTP/1.1" 200 -
+2024-06-22 11:15:04,702:INFO:127.0.0.1 - - [22/Jun/2024 11:15:04] "GET /add_review HTTP/1.1" 200 -
+2024-06-22 11:49:34,077:INFO:127.0.0.1 - - [22/Jun/2024 11:49:34] "GET / HTTP/1.1" 200 -
+2024-06-22 11:49:34,130:INFO:127.0.0.1 - - [22/Jun/2024 11:49:34] "GET /static/image.webp HTTP/1.1" 200 -
+2024-06-22 11:49:34,280:INFO:127.0.0.1 - - [22/Jun/2024 11:49:34] "GET / HTTP/1.1" 200 -
+2024-06-22 11:49:34,295:INFO:127.0.0.1 - - [22/Jun/2024 11:49:34] "[36mGET /static/image.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:49:34,495:INFO:127.0.0.1 - - [22/Jun/2024 11:49:34] "GET / HTTP/1.1" 200 -
+2024-06-22 11:49:34,511:INFO:127.0.0.1 - - [22/Jun/2024 11:49:34] "[36mGET /static/image.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:49:34,720:INFO:127.0.0.1 - - [22/Jun/2024 11:49:34] "GET / HTTP/1.1" 200 -
+2024-06-22 11:49:34,737:INFO:127.0.0.1 - - [22/Jun/2024 11:49:34] "[36mGET /static/image.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:49:47,696:INFO:127.0.0.1 - - [22/Jun/2024 11:49:47] "GET /login HTTP/1.1" 200 -
+2024-06-22 11:49:47,718:INFO:127.0.0.1 - - [22/Jun/2024 11:49:47] "GET /static/image1.jpeg HTTP/1.1" 200 -
+2024-06-22 11:50:03,130:INFO:127.0.0.1 - - [22/Jun/2024 11:50:03] "GET /display HTTP/1.1" 200 -
+2024-06-22 11:50:03,152:INFO:127.0.0.1 - - [22/Jun/2024 11:50:03] "GET /static/image1.webp HTTP/1.1" 200 -
+2024-06-22 11:50:13,007:INFO:127.0.0.1 - - [22/Jun/2024 11:50:13] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:50:13,029:INFO:127.0.0.1 - - [22/Jun/2024 11:50:13] "GET /static/image2.webp HTTP/1.1" 200 -
+2024-06-22 11:50:58,199:INFO:127.0.0.1 - - [22/Jun/2024 11:50:58] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:50:58,214:INFO:127.0.0.1 - - [22/Jun/2024 11:50:58] "[36mGET /static/image2.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:50:59,305:INFO:127.0.0.1 - - [22/Jun/2024 11:50:59] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:50:59,316:INFO:127.0.0.1 - - [22/Jun/2024 11:50:59] "[36mGET /static/image2.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:50:59,515:INFO:127.0.0.1 - - [22/Jun/2024 11:50:59] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:50:59,528:INFO:127.0.0.1 - - [22/Jun/2024 11:50:59] "[36mGET /static/image2.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:50:59,749:INFO:127.0.0.1 - - [22/Jun/2024 11:50:59] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:50:59,762:INFO:127.0.0.1 - - [22/Jun/2024 11:50:59] "[36mGET /static/image2.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:51:00,160:INFO:127.0.0.1 - - [22/Jun/2024 11:51:00] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:51:00,173:INFO:127.0.0.1 - - [22/Jun/2024 11:51:00] "[36mGET /static/image2.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:51:00,539:INFO:127.0.0.1 - - [22/Jun/2024 11:51:00] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:51:00,552:INFO:127.0.0.1 - - [22/Jun/2024 11:51:00] "[36mGET /static/image2.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:51:00,750:INFO:127.0.0.1 - - [22/Jun/2024 11:51:00] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:51:00,761:INFO:127.0.0.1 - - [22/Jun/2024 11:51:00] "[36mGET /static/image2.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:51:00,946:INFO:127.0.0.1 - - [22/Jun/2024 11:51:00] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:51:00,958:INFO:127.0.0.1 - - [22/Jun/2024 11:51:00] "[36mGET /static/image2.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:51:01,152:INFO:127.0.0.1 - - [22/Jun/2024 11:51:01] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:51:01,177:INFO:127.0.0.1 - - [22/Jun/2024 11:51:01] "[36mGET /static/image2.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:52:30,261:INFO:127.0.0.1 - - [22/Jun/2024 11:52:30] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:52:30,273:INFO:127.0.0.1 - - [22/Jun/2024 11:52:30] "[36mGET /static/image.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:52:49,930:INFO:127.0.0.1 - - [22/Jun/2024 11:52:49] "GET / HTTP/1.1" 200 -
+2024-06-22 11:52:49,941:INFO:127.0.0.1 - - [22/Jun/2024 11:52:49] "[36mGET /static/image2.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:53:41,278:INFO:127.0.0.1 - - [22/Jun/2024 11:53:41] "GET /display HTTP/1.1" 200 -
+2024-06-22 11:53:41,302:INFO:127.0.0.1 - - [22/Jun/2024 11:53:41] "[36mGET /static/image1.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:53:54,346:INFO:127.0.0.1 - - [22/Jun/2024 11:53:54] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:53:54,375:INFO:127.0.0.1 - - [22/Jun/2024 11:53:54] "[36mGET /static/image.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:54:35,860:INFO:127.0.0.1 - - [22/Jun/2024 11:54:35] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-22 11:54:35,875:INFO:127.0.0.1 - - [22/Jun/2024 11:54:35] "[36mGET /static/image.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:54:52,540:INFO:127.0.0.1 - - [22/Jun/2024 11:54:52] "GET /add_review HTTP/1.1" 200 -
+2024-06-22 11:54:52,563:INFO:127.0.0.1 - - [22/Jun/2024 11:54:52] "GET /static/image7.webp HTTP/1.1" 200 -
+2024-06-22 11:55:29,091:INFO:127.0.0.1 - - [22/Jun/2024 11:55:29] "GET /add_review HTTP/1.1" 200 -
+2024-06-22 11:55:29,096:INFO:127.0.0.1 - - [22/Jun/2024 11:55:29] "[36mGET /static/image7.webp HTTP/1.1[0m" 304 -
+2024-06-22 11:55:54,681:INFO:127.0.0.1 - - [22/Jun/2024 11:55:54] "GET / HTTP/1.1" 200 -
+2024-06-22 11:55:54,717:INFO:127.0.0.1 - - [22/Jun/2024 11:55:54] "[36mGET /static/image2.webp HTTP/1.1[0m" 304 -
+2024-06-27 11:22:52,830:INFO:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2024-06-27 11:22:52,830:INFO:[33mPress CTRL+C to quit[0m
+2024-06-27 11:22:52,843:INFO: * Restarting with stat
+2024-06-27 11:22:53,190:WARNING: * Debugger is active!
+2024-06-27 11:22:53,206:INFO: * Debugger PIN: 120-459-118
+2024-06-27 11:24:00,763:INFO:127.0.0.1 - - [27/Jun/2024 11:24:00] "[32mGET / HTTP/1.1[0m" 302 -
+2024-06-27 11:24:00,793:INFO:127.0.0.1 - - [27/Jun/2024 11:24:00] "GET /login?next=/ HTTP/1.1" 200 -
+2024-06-27 11:24:00,971:INFO:127.0.0.1 - - [27/Jun/2024 11:24:00] "GET /static/image1.jpeg HTTP/1.1" 200 -
+2024-06-27 11:24:01,986:INFO:127.0.0.1 - - [27/Jun/2024 11:24:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2024-06-27 11:24:15,612:INFO:127.0.0.1 - - [27/Jun/2024 11:24:15] "GET /register HTTP/1.1" 200 -
+2024-06-27 11:24:15,648:INFO:127.0.0.1 - - [27/Jun/2024 11:24:15] "GET /static/image.jpeg HTTP/1.1" 200 -
+2024-06-27 11:28:44,691:INFO:127.0.0.1 - - [27/Jun/2024 11:28:44] "GET /login?next=/ HTTP/1.1" 200 -
+2024-06-27 11:28:44,707:INFO:127.0.0.1 - - [27/Jun/2024 11:28:44] "[36mGET /static/image1.jpeg HTTP/1.1[0m" 304 -
+2024-06-27 11:29:28,505:INFO:127.0.0.1 - - [27/Jun/2024 11:29:28] "GET /login?next=/ HTTP/1.1" 200 -
+2024-06-27 11:29:28,525:INFO:127.0.0.1 - - [27/Jun/2024 11:29:28] "[36mGET /static/image1.jpeg HTTP/1.1[0m" 304 -
+2024-06-27 11:31:12,004:INFO:127.0.0.1 - - [27/Jun/2024 11:31:12] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2024-06-27 11:31:17,416:INFO:127.0.0.1 - - [27/Jun/2024 11:31:17] "GET /register HTTP/1.1" 200 -
+2024-06-27 11:31:17,444:INFO:127.0.0.1 - - [27/Jun/2024 11:31:17] "[36mGET /static/image.jpeg HTTP/1.1[0m" 304 -
+2024-06-27 11:31:27,219:INFO:User registered: udayk100
+2024-06-27 11:31:27,219:INFO:127.0.0.1 - - [27/Jun/2024 11:31:27] "[32mPOST /register HTTP/1.1[0m" 302 -
+2024-06-27 11:31:27,229:INFO:127.0.0.1 - - [27/Jun/2024 11:31:27] "GET /login HTTP/1.1" 200 -
+2024-06-27 11:31:27,254:INFO:127.0.0.1 - - [27/Jun/2024 11:31:27] "[36mGET /static/image1.jpeg HTTP/1.1[0m" 304 -
+2024-06-27 11:31:37,092:INFO:User logged in: udayk100
+2024-06-27 11:31:37,092:INFO:127.0.0.1 - - [27/Jun/2024 11:31:37] "[32mPOST /login HTTP/1.1[0m" 302 -
+2024-06-27 11:31:37,168:INFO:127.0.0.1 - - [27/Jun/2024 11:31:37] "GET / HTTP/1.1" 200 -
+2024-06-27 11:31:37,210:INFO:127.0.0.1 - - [27/Jun/2024 11:31:37] "GET /static/image2.webp HTTP/1.1" 200 -
+2024-06-27 11:33:48,276:INFO:127.0.0.1 - - [27/Jun/2024 11:33:48] "GET /display HTTP/1.1" 200 -
+2024-06-27 11:33:48,317:INFO:127.0.0.1 - - [27/Jun/2024 11:33:48] "GET /static/image1.webp HTTP/1.1" 200 -
+2024-06-27 11:33:52,923:INFO:127.0.0.1 - - [27/Jun/2024 11:33:52] "GET /add HTTP/1.1" 200 -
+2024-06-27 11:33:52,959:INFO:127.0.0.1 - - [27/Jun/2024 11:33:52] "GET /static/image3.webp HTTP/1.1" 200 -
+2024-06-27 11:33:58,225:INFO:127.0.0.1 - - [27/Jun/2024 11:33:58] "GET /promote HTTP/1.1" 200 -
+2024-06-27 11:33:58,266:INFO:127.0.0.1 - - [27/Jun/2024 11:33:58] "GET /static/image4.webp HTTP/1.1" 200 -
+2024-06-27 11:34:03,548:INFO:127.0.0.1 - - [27/Jun/2024 11:34:03] "GET /remove HTTP/1.1" 200 -
+2024-06-27 11:34:03,585:INFO:127.0.0.1 - - [27/Jun/2024 11:34:03] "GET /static/image5.webp HTTP/1.1" 200 -
+2024-06-27 11:34:08,298:INFO:127.0.0.1 - - [27/Jun/2024 11:34:08] "GET /update HTTP/1.1" 200 -
+2024-06-27 11:34:08,335:INFO:127.0.0.1 - - [27/Jun/2024 11:34:08] "GET /static/image6.webp HTTP/1.1" 200 -
+2024-06-27 11:34:14,452:INFO:127.0.0.1 - - [27/Jun/2024 11:34:14] "GET /display_reviews HTTP/1.1" 200 -
+2024-06-27 11:34:14,498:INFO:127.0.0.1 - - [27/Jun/2024 11:34:14] "GET /static/image.webp HTTP/1.1" 200 -
+2024-06-27 11:34:20,383:INFO:127.0.0.1 - - [27/Jun/2024 11:34:20] "[31m[1mGET /add_review HTTP/1.1[0m" 403 -
+2024-06-27 11:34:41,243:INFO:User logged out: udayk100
+2024-06-27 11:34:41,246:INFO:127.0.0.1 - - [27/Jun/2024 11:34:41] "[32mGET /logout HTTP/1.1[0m" 302 -
+2024-06-27 11:34:41,256:INFO:127.0.0.1 - - [27/Jun/2024 11:34:41] "GET /login HTTP/1.1" 200 -
+2024-06-27 11:34:41,286:INFO:127.0.0.1 - - [27/Jun/2024 11:34:41] "[36mGET /static/image1.jpeg HTTP/1.1[0m" 304 -
